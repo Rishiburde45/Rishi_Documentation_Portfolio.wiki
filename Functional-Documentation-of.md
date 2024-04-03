@@ -1,7 +1,5 @@
-# Functional documentation of 
+# Table of contents
 
-## Table of contents
+# Introduction
 
-## Introduction
-
-## Description
+# Description
